@@ -30,7 +30,7 @@
   },
   "dependencies": {
     "@libsql/client": "^0.18.0",
-    "hono": "^4.13.19"
+    "hono": "^4.13.23"
   },
   "optionalDependencies": {
     "@hono/node-server": "^2.1.9"
